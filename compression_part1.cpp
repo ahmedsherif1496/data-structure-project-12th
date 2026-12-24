@@ -1,3 +1,11 @@
+//getFileName()  : gets the file name from a path.
+//joinPath()     : joins a folder and a file name.
+//compressFile() : counts byte frequencies, builds Huffman codes,
+//calculates padding and opens the .cod file.
+//Written with the help of AI.
+
+
+
 string getFileName(string path)
 {
     size_t pos = path.find_last_of("/\\");
