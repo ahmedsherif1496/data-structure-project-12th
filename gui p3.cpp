@@ -1,3 +1,8 @@
+// GUI part 3 + main().
+// Creates the window and its buttons and reacts to clicks (browse, run).
+// main() opens the GUI when there are no arguments, otherwise it runs the
+// command-line interface (-c to compress, -d to decompress).
+// This part of the code was written with the help of ai
 #ifdef _WIN32
 
 HWND addControl(HWND parent, const char* type, const char* text, DWORD style,
