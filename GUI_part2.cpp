@@ -1,3 +1,12 @@
+//this is the second part of the GUI interface
+//when the user clicks Run, it checks the chosen file or folder
+//then runs the program to compress or decompress each file
+//and shows the results in the window 
+//Written with the help of AI.
+
+
+
+
 #ifdef _WIN32
 
 bool runCLI(string arguments, string& output)
