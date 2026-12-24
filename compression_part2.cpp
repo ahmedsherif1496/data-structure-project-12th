@@ -1,4 +1,13 @@
-    if (!cod)
+//the rest of the compressfile() writes the code table to the end,
+//it saves the code in the .cod file and saves compressed data in the .com file 
+//and then shows the file size before and after compressiom
+//Written with the help of AI.
+
+
+
+
+
+if (!cod)
     {
         cout << "ERROR: cannot create " << codPath << endl;
         return false;
