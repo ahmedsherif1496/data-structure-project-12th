@@ -1,0 +1,8 @@
+Huffman coding is a way to make files smaller without losing any information.
+It gives short codes to characters that appear many times, and longer codes
+to characters that appear only a few times. The program counts every character,
+puts them in a min-heap, builds a binary tree, and walks the tree to find each code.
+Going left adds a 0 and going right adds a 1. The codes are saved in a .cod file,
+and the compressed bits are saved in a .com file. To decompress, the program reads
+the codes, rebuilds the tree, and follows the bits from the root to the leaves.
+This file has many spaces and common letters like e, t, a and o, so it compresses well.
