@@ -1,8 +1,6 @@
-// Part 1 - Data structures and the Huffman tree.
-// Defines the tree node and our own min-heap, counts how many times each
-// character appears, builds the Huffman tree, and generates the 0/1 code
-// for every character.
-// This part of the code was written with the help of AI 
+// This part defines the Huffman tree node and the MinHeap class (with insert
+ // and heapifyUp), plus deleteTree() to free the tree's memory.
+ // Written with the help of AI.
 #include <iostream>
 #include <fstream>
 #include <string>
