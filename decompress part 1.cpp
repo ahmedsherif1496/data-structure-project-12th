@@ -1,3 +1,8 @@
+//  Decompression p1: insertCode().
+// Puts one code from the .cod file back into the Huffman tree:
+// '0' goes left, '1' goes right, missing nodes are created, and the
+// character is stored at the end of the path.
+// This part of the code was written with the help of AI
 bool insertCode(Node* root, string code, unsigned char ch)
 {
     if (code.empty())
