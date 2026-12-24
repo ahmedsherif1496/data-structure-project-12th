@@ -1,3 +1,7 @@
+// Decompression p2: decompressFile().
+// Reads the .cod file, rebuilds the Huffman tree with insertCode(), then reads
+// the bits of the .com file and walks the tree to restore the original file.
+// This part of the code was written with the help of ai
 bool decompressFile(string comPath, string outDir)
 {
     if (comPath.size() < 4 || comPath.substr(comPath.size() - 4) != ".com")
