@@ -1,3 +1,6 @@
+// This part completes the MinHeap (heapifyDown and extractMin), counts how often
+ // each byte appears in a file, builds the Huffman tree and generates the codes.
+ // Written with the help of AI.
 void MinHeap::heapifyDown(int i)
 {
     while (true)
