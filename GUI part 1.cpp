@@ -1,3 +1,6 @@
+// This part sets up the Windows GUI: control IDs and window handles, helpers for
+ // reading text, logging and checking paths, and the file/folder browse dialogs.
+ // Written with the help of AI.
 #ifdef _WIN32
 #include <windows.h>
 #include <commdlg.h>
